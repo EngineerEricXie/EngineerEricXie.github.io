@@ -17,6 +17,8 @@ I build AI systems for physical and biological problems, with a focus on graph n
 <span class='anchor' id='news'></span>
 
 # 🔥 News
+- *2026.11*: &nbsp;Our perspective [Digital twin of brain neural systems: Opportunities for computational mechanics and AI](https://doi.org/10.1093/pnasnexus/pgag414) was accepted by *PNAS Nexus*.
+- *2026.11*: &nbsp;Co-authored [FrontierPhysics](https://arxiv.org/abs/2611.06910), a benchmark of whether AI agents can do end-to-end physics research.
 - *2026.09*: &nbsp;Released [MGRD](https://arxiv.org/abs/2609.23990), an arXiv preprint on compact, variance-aware neurite forecasting across simulation and microscopy data.
 - *2026.07*: &nbsp;Co-authored a bioRxiv preprint on predicting macroscopic axon topology from microscopic growth kinematics in cortical neurospheres.
 - *2025.09*: &nbsp;Passed the Ph.D. qualifying exam at Carnegie Mellon University.
@@ -67,6 +69,32 @@ Built a validated C++/CUDA simulation pipeline for flow and transport in complex
 
 # 📝 Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PNAS Nexus 2026</div><a href="https://doi.org/10.1093/pnasnexus/pgag414"><img src='images/publications/brain-digital-twin.svg' alt="Schematic of a brain digital twin: observation, prediction and decision form a closed loop around a subject-specific brain model" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Digital Twin of Brain Neural Systems: Opportunities for Computational Mechanics and AI**&nbsp;[[link]](https://doi.org/10.1093/pnasnexus/pgag414)
+
+Y.J. Zhang, **T.Y. Hsieh**, C. Anitescu
+
+*PNAS Nexus*, 2026 (accepted)
+
+- A perspective on brain digital twins as closed observation–prediction–decision loops, setting out five roles for AI across seven application domains, with a verification, validation, and credibility framework for clinical translation.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href="https://arxiv.org/abs/2611.06910"><img src='images/publications/frontierphysics.png' alt="FrontierPhysics overview: physicists build tasks, the tasks pass quality review, AI agents run them, rollouts are graded and failures are analyzed" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+**FrontierPhysics: Evaluating Agents for End-to-End Physics Research**&nbsp;[[link]](https://arxiv.org/abs/2611.06910)
+
+B. You, W. Ke, R. Rosenauer, B. Liu, …, **T.Y. Hsieh**, …, G. Ceder, H. Haeffner (72 authors)
+
+*arXiv preprint*, 2026
+
+- An end-to-end benchmark of **56** research tasks written by **42** physicists across nine domains. Across **22** models in 26 configurations, none passes more than **46** of its 168 rollouts.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><a href="https://arxiv.org/html/2609.23990v1#S2.F1"><img src='images/publications/mgrd.png' alt="MGRD workflow: morphology conditioning, residual diffusion, gated denoising, and probabilistic neurite forecasts" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -98,7 +126,7 @@ C. Kim, M. Kim, H. Cao, **T.Y. Hsieh**, Y.J. Zhang, T. Cohen-Karni, V. Webster-W
 
 **Decoding the Neural Enigma: Digital Twins of Neurons Revolutionize Brain Research**&nbsp;[[link]](https://www.siam.org/publications/siam-news/articles/decoding-the-neural-enigma-digital-twins-of-neurons-revolutionize-brain-research/)
 
-**T.Y. Hsieh**, A. Aldirany, J. Zhang
+Y.J. Zhang, **T.Y. Hsieh**
 
 *SIAM News*, 2026
 

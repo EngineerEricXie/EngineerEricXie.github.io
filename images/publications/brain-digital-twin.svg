@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 630" width="1400" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Brain digital twin as a closed loop</title>
+  <desc id="d">Schematic: observation, prediction and decision form a closed loop around a subject-specific brain model, with five roles for AI listed alongside.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="9" refY="6" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" orient="auto-start-reverse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#3d5fd9"/>
+    </marker>
+  </defs>
+  <rect width="1400" height="630" fill="#fbfbfc"/>
+
+  <!-- closed loop -->
+  <g fill="none" stroke="#3d5fd9" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M 428 131 A 210 210 0 0 1 554 349"/>
+    <path d="M 470 487 A 210 210 0 0 1 230 487"/>
+    <path d="M 146 349 A 210 210 0 0 1 272 131"/>
+  </g>
+
+  <!-- centre: subject-specific model -->
+  <circle cx="350" cy="315" r="104" fill="#e2e8fb" stroke="#aab3c0" stroke-width="2"/>
+  <text x="350" y="302" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#12161c">Subject-specific</text>
+  <text x="350" y="338" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#12161c">brain model</text>
+
+  <!-- loop nodes -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#12161c" text-anchor="middle">
+    <rect x="245" y="72" width="210" height="64" rx="12" fill="#ffffff" stroke="#12161c" stroke-width="2.5"/>
+    <text x="350" y="114">Observation</text>
+    <rect x="462" y="372" width="196" height="64" rx="12" fill="#ffffff" stroke="#12161c" stroke-width="2.5"/>
+    <text x="560" y="414">Prediction</text>
+    <rect x="52" y="372" width="176" height="64" rx="12" fill="#ffffff" stroke="#12161c" stroke-width="2.5"/>
+    <text x="140" y="414">Decision</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#5f6773" text-anchor="middle">
+    <text x="350" y="56">imaging · electrophysiology</text>
+    <text x="560" y="462">mechanics + AI</text>
+    <text x="140" y="462">decision support</text>
+  </g>
+
+  <!-- divider -->
+  <line x1="740" y1="90" x2="740" y2="540" stroke="#d8dde4" stroke-width="2"/>
+
+  <!-- five roles for AI -->
+  <text x="800" y="128" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2.5" fill="#1e3591">FIVE ROLES FOR AI</text>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#12161c">
+    <text x="852" y="200">Image-to-model pipelines</text>
+    <text x="852" y="272">Inverse problems and personalization</text>
+    <text x="852" y="344">Surrogate and reduced-order modeling</text>
+    <text x="852" y="416">Data assimilation</text>
+    <text x="852" y="488">Uncertainty quantification</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#3d5fd9">
+    <text x="800" y="198">01</text>
+    <text x="800" y="270">02</text>
+    <text x="800" y="342">03</text>
+    <text x="800" y="414">04</text>
+    <text x="800" y="486">05</text>
+  </g>
+</svg>
