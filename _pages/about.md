@@ -17,10 +17,10 @@ I build AI systems for physical and biological problems, with a focus on graph n
 <span class='anchor' id='news'></span>
 
 # 🔥 News
+- *2026.12*: &nbsp;Our paper on [predicting macroscopic axon topology from microscopic growth kinematics](https://doi.org/10.1007/s12021-026-09833-x) in cortical neurospheres was published in *Neuroinformatics*.
 - *2026.11*: &nbsp;Our perspective [Digital twin of brain neural systems: Opportunities for computational mechanics and AI](https://doi.org/10.1093/pnasnexus/pgag414) was accepted by *PNAS Nexus*.
 - *2026.11*: &nbsp;Co-authored [FrontierPhysics](https://arxiv.org/abs/2611.06910), a benchmark of whether AI agents can do end-to-end physics research.
 - *2026.09*: &nbsp;Released [MGRD](https://arxiv.org/abs/2609.23990), an arXiv preprint on compact, variance-aware neurite forecasting across simulation and microscopy data.
-- *2026.07*: &nbsp;Co-authored a bioRxiv preprint on predicting macroscopic axon topology from microscopic growth kinematics in cortical neurospheres.
 - *2025.09*: &nbsp;Passed the Ph.D. qualifying exam at Carnegie Mellon University.
 - *2025.07*: &nbsp;Presented autoencoder-based surrogate modeling work at the 18th U.S. National Congress on Computational Mechanics in Chicago and received a Travel Award.
 
@@ -108,14 +108,14 @@ B. You, W. Ke, R. Rosenauer, B. Liu, …, **T.Y. Hsieh**, …, G. Ceder, H. Haef
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">bioRxiv 2026</div><a href="https://www.biorxiv.org/content/10.64898/2026.07.30.741748v1"><img src='images/publications/axon-topology.png' alt="Experimental validation of simulated cortical neurosphere axon topology" width="100%"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neuroinformatics 2026</div><a href="https://doi.org/10.1007/s12021-026-09833-x"><img src='images/publications/axon-topology.png' alt="Experimental validation of simulated cortical neurosphere axon topology" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
-**Predicting Macroscopic Axon Topology from Microscopic Kinematics: An Interactive Tracking and Random Walk Pipeline for Substrate-Dependent Cortical Neurospheres**&nbsp;[[link]](https://www.biorxiv.org/content/10.64898/2026.07.30.741748v1)
+**Predicting Macroscopic Axon Topology from Microscopic Kinematics: An Interactive Tracking and Random Walk Pipeline for Substrate-Dependent Cortical Neurospheres**&nbsp;[[link]](https://doi.org/10.1007/s12021-026-09833-x)
 
-C. Kim, M. Kim, H. Cao, **T.Y. Hsieh**, Y.J. Zhang, T. Cohen-Karni, V. Webster-Wood
+C. Kim, M. Kim, H. Cao, **T.Y. Hsieh**, Y.J. Zhang, T. Cohen-Karni, V.A. Webster-Wood
 
-*bioRxiv*, 2026
+*Neuroinformatics*, 2026
 
 - Linked single-axon growth dynamics to network-scale topology; the generative model reproduced both microscopic behavior and macroscopic axonal density.
 </div>
